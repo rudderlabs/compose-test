@@ -1,3 +1,4 @@
+// Deprecated: use github.com/rudderlabs/rudder-go-kit/testhelper/docker/compose.
 module github.com/rudderlabs/compose-test
 
 go 1.25.0
